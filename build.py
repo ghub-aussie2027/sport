@@ -47,21 +47,6 @@ def f1():
                     2 if label == "Race" else 1, KAYO, "Paid", F1_SRC))
     return out
 
-def nba():
-    out, cursor = [], None
-    while True:
-        q = {"start_date": (NOW - timedelta(3)).date(), "end_date": (NOW + timedelta(45)).date(), "per_page": 100}
-        if cursor: q["cursor"] = cursor
-        page = get("https://api.balldontlie.io/v1/games?" + urllib.parse.urlencode(q),
-                   {"Authorization": os.environ["BALLDONTLIE_KEY"]})
-        for g in page["data"]:
-            if g.get("datetime"):
-                out.append(ev(f"nba-{g['id']}", "NBA",
-                    f"{g['visitor_team']['full_name']} at {g['home_team']['full_name']}", iso(g["datetime"]), 2.5))
-        cursor = page.get("meta", {}).get("next_cursor")
-        if not cursor: return out
-        time.sleep(13)  # free tier: 5 requests a minute
-
 def cricket():
     key = os.environ["CRICKET_KEY"]
     def api(path, **q):
@@ -156,7 +141,7 @@ def ics(events):
 
 if __name__ == "__main__":
     failed, events = [], []
-    for name, fn in (("afl", afl), ("f1", f1), ("nba", nba), ("cricket", cricket)):
+    for name, fn in (("afl", afl), ("f1", f1), ("cricket", cricket)):
         events += load(name, fn, failed)
     manual(events)
     Path("public").mkdir(exist_ok=True)
