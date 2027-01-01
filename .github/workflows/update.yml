@@ -1,0 +1,43 @@
+name: Update calendar
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [manual.csv, build.py]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: calendar
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build.py
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+          CRICKET_KEY: ${{ secrets.CRICKET_KEY }}
+      - name: Save last good data
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add data
+          git commit -m "Update data" || true
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+      - name: Alert if a source failed
+        run: |
+          if [ -s failed.txt ]; then cat failed.txt; exit 1; fi
