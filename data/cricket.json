@@ -1,5 +1,489 @@
 [
  {
+  "uid": "cr-7b4c4f79-b96b-462c-809e-000ab0a90c52-0",
+  "sport": "Cricket",
+  "title": "Sydney Thunder vs Melbourne Stars, 32nd Match, Big Bash League 2026-27",
+  "start": "2027-01-11T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-6f833d56-9962-4341-b441-0b8019ce18d1-0",
+  "sport": "Cricket",
+  "title": "Melbourne Stars vs Sydney Sixers, 27th Match, Big Bash League 2026-27",
+  "start": "2027-01-07T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-97ff2758-8055-4bf7-8c54-0c1663e9d87c-0",
+  "sport": "Cricket",
+  "title": "Melbourne Stars vs Adelaide Strikers, 5th Match, Big Bash League 2026-27",
+  "start": "2026-12-18T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-89bace87-b2d9-4685-b4d8-0c50e03743ea-0",
+  "sport": "Cricket",
+  "title": "Adelaide Strikers vs Melbourne Renegades, 26th Match, Big Bash League 2026-27",
+  "start": "2027-01-06T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-2d49471a-aa74-4ab0-b901-11c80f044013-0",
+  "sport": "Cricket",
+  "title": "Brisbane Heat vs Adelaide Strikers, 15th Match, Big Bash League 2026-27",
+  "start": "2026-12-28T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-880a7f9c-6325-41c3-ad82-24244526a560-0",
+  "sport": "Cricket",
+  "title": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
+  "start": "2026-12-31T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-7938840e-ef01-4724-acbb-271c992160e9-0",
+  "sport": "Cricket",
+  "title": "Perth Scorchers vs Melbourne Stars, 13th Match, Big Bash League 2026-27",
+  "start": "2026-12-26T10:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-8f5f6bca-d4ec-4a3b-bf85-2ce02643cf04-0",
+  "sport": "Cricket",
+  "title": "Brisbane Heat vs Sydney Thunder, 40th Match, Big Bash League 2026-27",
+  "start": "2027-01-17T09:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-8473b12b-a0b4-4417-a088-3bcbb39e50a1-0",
+  "sport": "Cricket",
+  "title": "Tbc vs Tbc, Qualifier, Big Bash League 2026-27",
+  "start": "2027-01-19T08:30:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-44b6049c-0dbf-43d7-b34c-3da76108855d-0",
+  "sport": "Cricket",
+  "title": "Adelaide Strikers vs Hobart Hurricanes, 33rd Match, Big Bash League 2026-27",
+  "start": "2027-01-12T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-17657884-8b49-4ea8-8f2e-5753451451ff-0",
+  "sport": "Cricket",
+  "title": "Sydney Thunder vs Perth Scorchers, 21st Match, Big Bash League 2026-27",
+  "start": "2027-01-02T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-57a0fcf0-5216-4d0f-a305-5d081b36700b-0",
+  "sport": "Cricket",
+  "title": "Melbourne Stars vs Hobart Hurricanes, 35th Match, Big Bash League 2026-27",
+  "start": "2027-01-14T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-e01f767b-f3d2-4b49-94f8-68e5eb2124e1-0",
+  "sport": "Cricket",
+  "title": "Brisbane Heat vs Sydney Sixers, 2nd Match, Big Bash League 2026-27",
+  "start": "2026-12-15T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-3372d83a-023e-4723-8b46-6978778cbe5d-0",
+  "sport": "Cricket",
+  "title": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
+  "start": "2027-01-01T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-ee538329-2f05-410b-8a82-6ae71f235f0a-0",
+  "sport": "Cricket",
+  "title": "Hobart Hurricanes vs Sydney Thunder, 25th Match, Big Bash League 2026-27",
+  "start": "2027-01-05T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-011dfa9f-c03e-430d-8757-6b9ea077ecac-0",
+  "sport": "Cricket",
+  "title": "Sydney Sixers vs Adelaide Strikers, 22nd Match, Big Bash League 2026-27",
+  "start": "2027-01-03T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-0a52221d-f489-45d9-8beb-6d02f63effb1-0",
+  "sport": "Cricket",
+  "title": "Sydney Sixers vs Sydney Thunder, 36th Match, Big Bash League 2026-27",
+  "start": "2027-01-15T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-900e2e65-ac60-4d50-bbbb-719af33f1e9b-0",
+  "sport": "Cricket",
+  "title": "Melbourne Stars vs Brisbane Heat, 8th Match, Big Bash League 2026-27",
+  "start": "2026-12-21T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-7e68c1b5-dfe8-438e-9432-7e0dfb14df71-0",
+  "sport": "Cricket",
+  "title": "Adelaide Strikers vs Perth Scorchers, 37th Match, Big Bash League 2026-27",
+  "start": "2027-01-16T05:00:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-dbaf472f-8b80-442d-b9c4-7f88260c609b-0",
+  "sport": "Cricket",
+  "title": "Hobart Hurricanes vs Melbourne Stars, 16th Match, Big Bash League 2026-27",
+  "start": "2026-12-29T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-6c01aeb6-8b9b-49d9-84a2-7fbde9df2521-0",
+  "sport": "Cricket",
+  "title": "Tbc vs Tbc, Knockout, Big Bash League 2026-27",
+  "start": "2027-01-20T08:30:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-e6d01541-d989-4774-8bcd-7fd46eded483-0",
+  "sport": "Cricket",
+  "title": "Sydney Thunder vs Sydney Sixers, 6th Match, Big Bash League 2026-27",
+  "start": "2026-12-19T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-d3eb24eb-5f04-466f-b130-835f0806f3f9-0",
+  "sport": "Cricket",
+  "title": "Perth Scorchers vs Melbourne Renegades, 34th Match, Big Bash League 2026-27",
+  "start": "2027-01-13T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-51b22a3e-f7c4-4002-8d8e-8b22dddb2a73-0",
+  "sport": "Cricket",
+  "title": "Sydney Sixers vs Perth Scorchers, 30th Match, Big Bash League 2026-27",
+  "start": "2027-01-10T02:45:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-7dc2306a-dff2-4659-8370-8e4a3e65baa7-0",
+  "sport": "Cricket",
+  "title": "Tbc vs Tbc, Final, Big Bash League 2026-27",
+  "start": "2027-01-26T08:30:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-7de61205-d558-4e1d-9535-94d2ba824585-0",
+  "sport": "Cricket",
+  "title": "Perth Scorchers vs Brisbane Heat, 24th Match, Big Bash League 2026-27",
+  "start": "2027-01-04T10:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-e98dc474-0a03-42c3-b3ad-98d4130a545c-0",
+  "sport": "Cricket",
+  "title": "Hobart Hurricanes vs Brisbane Heat, 4th Match, Big Bash League 2026-27",
+  "start": "2026-12-17T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-2f261ff6-2aba-4591-b572-a1def987980d-0",
+  "sport": "Cricket",
+  "title": "Melbourne Stars vs Melbourne Renegades, 23rd Match, Big Bash League 2026-27",
+  "start": "2027-01-04T07:05:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c-0",
+  "sport": "Cricket",
+  "title": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
+  "start": "2027-01-01T05:00:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-367da571-b359-46b1-a429-a22d10786eb4-0",
+  "sport": "Cricket",
+  "title": "Sydney Sixers vs Brisbane Heat, 12th Match, Big Bash League 2026-27",
+  "start": "2026-12-26T07:00:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-37d90eef-5efa-4be7-9022-a3c6b1dc3de6-0",
+  "sport": "Cricket",
+  "title": "Melbourne Renegades vs Perth Scorchers, 1st Match, Big Bash League 2026-27",
+  "start": "2026-12-12T08:00:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-39fcf707-244f-42dd-a8eb-a8bfd9131e4f-0",
+  "sport": "Cricket",
+  "title": "Perth Scorchers vs Hobart Hurricanes, 7th Match, Big Bash League 2026-27",
+  "start": "2026-12-20T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-cbfba32e-af07-4f06-b530-b2211adad584-0",
+  "sport": "Cricket",
+  "title": "Melbourne Renegades vs Melbourne Stars, 38th Match, Big Bash League 2026-27",
+  "start": "2027-01-16T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-16cc61a6-4602-4b43-ada9-c582d94de06b-0",
+  "sport": "Cricket",
+  "title": "Tbc vs Tbc, Challenger, Big Bash League 2026-27",
+  "start": "2027-01-23T08:30:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-0f9ef7b9-519e-4aab-93b4-cd1213ebc427-0",
+  "sport": "Cricket",
+  "title": "Hobart Hurricanes vs Adelaide Strikers, 29th Match, Big Bash League 2026-27",
+  "start": "2027-01-09T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-ffbf8014-2720-494d-9f81-cde717ce33ea-0",
+  "sport": "Cricket",
+  "title": "Brisbane Heat vs Perth Scorchers, 28th Match, Big Bash League 2026-27",
+  "start": "2027-01-08T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-3d5b1a9a-e75e-4492-8950-cfe97cca0d08-0",
+  "sport": "Cricket",
+  "title": "Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27",
+  "start": "2026-12-23T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-d3fc3326-569b-4885-889c-d8441dce3e2d-0",
+  "sport": "Cricket",
+  "title": "Melbourne Renegades vs Brisbane Heat, 31st Match, Big Bash League 2026-27",
+  "start": "2027-01-10T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-66ef04ef-3de0-45ac-b952-ea3adf2a1296-0",
+  "sport": "Cricket",
+  "title": "Sydney Sixers vs Melbourne Renegades, 9th Match, Big Bash League 2026-27",
+  "start": "2026-12-22T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-cb4a99ca-9ae6-49e0-a9b3-eb83f0fe633a-0",
+  "sport": "Cricket",
+  "title": "Hobart Hurricanes vs Sydney Sixers, 39th Match, Big Bash League 2026-27",
+  "start": "2027-01-17T02:40:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-b18be571-6c89-4d5c-9a60-f460f3e4a2cf-0",
+  "sport": "Cricket",
+  "title": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
+  "start": "2026-12-30T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-80718e75-246e-4bc0-a974-f7f27564031d-0",
+  "sport": "Cricket",
+  "title": "Sydney Thunder vs Melbourne Renegades, 14th Match, Big Bash League 2026-27",
+  "start": "2026-12-27T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-0b59f3a8-e5e2-4c6e-92f7-fbb54447d515-0",
+  "sport": "Cricket",
+  "title": "Sydney Thunder vs Adelaide Strikers, 3rd Match, Big Bash League 2026-27",
+  "start": "2026-12-16T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-037e2987-ba66-4727-a989-fe39744ba201-0",
+  "sport": "Cricket",
+  "title": "Melbourne Renegades vs Hobart Hurricanes, 11th Match, Big Bash League 2026-27",
+  "start": "2026-12-24T08:15:00+00:00",
+  "hours": 3.5,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
   "uid": "cr-180ab62c-093a-4c7c-86e2-adbe07598727-0",
   "sport": "Cricket",
   "title": "Australia vs England, Only Test, Australia vs England, 150th Anniversary Test Match, 2027 (day 1)",
@@ -8,7 +492,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-180ab62c-093a-4c7c-86e2-adbe07598727-1",
@@ -19,7 +503,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-180ab62c-093a-4c7c-86e2-adbe07598727-2",
@@ -30,7 +514,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-180ab62c-093a-4c7c-86e2-adbe07598727-3",
@@ -41,7 +525,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-180ab62c-093a-4c7c-86e2-adbe07598727-4",
@@ -52,7 +536,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-b022b5dd-0481-42b2-8fe7-576134eeb24c-0",
@@ -63,7 +547,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-b022b5dd-0481-42b2-8fe7-576134eeb24c-1",
@@ -74,7 +558,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-b022b5dd-0481-42b2-8fe7-576134eeb24c-2",
@@ -85,7 +569,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-b022b5dd-0481-42b2-8fe7-576134eeb24c-3",
@@ -96,7 +580,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-b022b5dd-0481-42b2-8fe7-576134eeb24c-4",
@@ -107,7 +591,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-7334d8fe-3f55-4410-9209-893e933ac57b-0",
@@ -118,7 +602,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-7334d8fe-3f55-4410-9209-893e933ac57b-1",
@@ -129,7 +613,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-7334d8fe-3f55-4410-9209-893e933ac57b-2",
@@ -140,7 +624,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-7334d8fe-3f55-4410-9209-893e933ac57b-3",
@@ -151,7 +635,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-7334d8fe-3f55-4410-9209-893e933ac57b-4",
@@ -162,7 +646,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-a6af3abf-3082-425b-abb4-bf7bae239b12-0",
@@ -173,7 +657,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-a6af3abf-3082-425b-abb4-bf7bae239b12-1",
@@ -184,7 +668,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-a6af3abf-3082-425b-abb4-bf7bae239b12-2",
@@ -195,7 +679,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-a6af3abf-3082-425b-abb4-bf7bae239b12-3",
@@ -206,7 +690,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-a6af3abf-3082-425b-abb4-bf7bae239b12-4",
@@ -217,7 +701,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-363fdece-5d34-416c-9d67-f23e566a8d9e-0",
@@ -228,7 +712,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-363fdece-5d34-416c-9d67-f23e566a8d9e-1",
@@ -239,7 +723,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-363fdece-5d34-416c-9d67-f23e566a8d9e-2",
@@ -250,7 +734,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-363fdece-5d34-416c-9d67-f23e566a8d9e-3",
@@ -261,7 +745,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-363fdece-5d34-416c-9d67-f23e566a8d9e-4",
@@ -272,7 +756,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-11fe5acf-43ce-4ea8-aa1d-f34e23d3b4fe-0",
@@ -283,7 +767,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-11fe5acf-43ce-4ea8-aa1d-f34e23d3b4fe-1",
@@ -294,7 +778,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-11fe5acf-43ce-4ea8-aa1d-f34e23d3b4fe-2",
@@ -305,7 +789,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-11fe5acf-43ce-4ea8-aa1d-f34e23d3b4fe-3",
@@ -316,7 +800,7 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  },
  {
   "uid": "cr-11fe5acf-43ce-4ea8-aa1d-f34e23d3b4fe-4",
@@ -327,6 +811,226 @@
   "watch": "Broadcaster TBC",
   "cost": "Unknown",
   "source": "None yet",
-  "checked": "2027-01-02T01:22:26.397790+00:00"
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-180e1d99-7962-4254-87be-4388b6fe7a05-0",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27 (day 1)",
+  "start": "2026-12-17T00:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-180e1d99-7962-4254-87be-4388b6fe7a05-1",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27 (day 2)",
+  "start": "2026-12-18T00:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-180e1d99-7962-4254-87be-4388b6fe7a05-2",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27 (day 3)",
+  "start": "2026-12-19T00:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-180e1d99-7962-4254-87be-4388b6fe7a05-3",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27 (day 4)",
+  "start": "2026-12-20T00:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-180e1d99-7962-4254-87be-4388b6fe7a05-4",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27 (day 5)",
+  "start": "2026-12-21T00:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-5a984dfc-39ac-4833-9d0b-5b080533c12e-0",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 3rd Test, New Zealand tour of Australia, 2026-27 (day 1)",
+  "start": "2026-12-26T11:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-5a984dfc-39ac-4833-9d0b-5b080533c12e-1",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 3rd Test, New Zealand tour of Australia, 2026-27 (day 2)",
+  "start": "2026-12-27T11:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-5a984dfc-39ac-4833-9d0b-5b080533c12e-2",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 3rd Test, New Zealand tour of Australia, 2026-27 (day 3)",
+  "start": "2026-12-28T11:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-5a984dfc-39ac-4833-9d0b-5b080533c12e-3",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 3rd Test, New Zealand tour of Australia, 2026-27 (day 4)",
+  "start": "2026-12-29T11:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-5a984dfc-39ac-4833-9d0b-5b080533c12e-4",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 3rd Test, New Zealand tour of Australia, 2026-27 (day 5)",
+  "start": "2026-12-30T11:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-514bf902-7ce1-47b7-a653-8dff4166ba64-0",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 1st Test, New Zealand tour of Australia, 2026-27 (day 1)",
+  "start": "2026-12-09T02:20:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-514bf902-7ce1-47b7-a653-8dff4166ba64-1",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 1st Test, New Zealand tour of Australia, 2026-27 (day 2)",
+  "start": "2026-12-10T02:20:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-514bf902-7ce1-47b7-a653-8dff4166ba64-2",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 1st Test, New Zealand tour of Australia, 2026-27 (day 3)",
+  "start": "2026-12-11T02:20:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-514bf902-7ce1-47b7-a653-8dff4166ba64-3",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 1st Test, New Zealand tour of Australia, 2026-27 (day 4)",
+  "start": "2026-12-12T02:20:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-514bf902-7ce1-47b7-a653-8dff4166ba64-4",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 1st Test, New Zealand tour of Australia, 2026-27 (day 5)",
+  "start": "2026-12-13T02:20:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-98afe783-4363-4def-9252-ab9e891952c5-0",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27 (day 1)",
+  "start": "2027-01-04T23:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-98afe783-4363-4def-9252-ab9e891952c5-1",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27 (day 2)",
+  "start": "2027-01-05T23:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-98afe783-4363-4def-9252-ab9e891952c5-2",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27 (day 3)",
+  "start": "2027-01-06T23:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-98afe783-4363-4def-9252-ab9e891952c5-3",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27 (day 4)",
+  "start": "2027-01-07T23:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
+ },
+ {
+  "uid": "cr-98afe783-4363-4def-9252-ab9e891952c5-4",
+  "sport": "Cricket",
+  "title": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27 (day 5)",
+  "start": "2027-01-08T23:30:00+00:00",
+  "hours": 7,
+  "watch": "Kayo",
+  "cost": "Paid",
+  "source": "https://india.com.au/cricket/guides/how-to-watch-cricket-in-australia",
+  "checked": "2027-01-02T02:21:43.095133+00:00"
  }
 ]
