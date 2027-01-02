@@ -47,6 +47,11 @@ def f1():
                     2 if label == "Race" else 1, KAYO, "Paid", F1_SRC))
     return out
 
+def in_season(s):
+    text = f"{s['name']} {s.get('startDate', '')} {s.get('endDate', '')}"
+    # a summer season such as "2026-27" may not mention the new year
+    return str(NOW.year) in text or f"{NOW.year - 1}-{str(NOW.year)[2:]}" in text
+
 def cricket():
     key = os.environ["CRICKET_KEY"]
     def api(path, **q):
@@ -55,7 +60,7 @@ def cricket():
         return r["data"]
     series = {s["id"]: s for term in ("Big Bash", "Australia") for s in api("series", search=term)
               if not any(w in s["name"] for w in ("Women", "Under", "U19", " A "))
-              and str(NOW.year) in str(s.get("startDate", "")) + str(s.get("endDate", "")) + s["name"]}
+              and in_season(s)}
     out = []
     for sid, s in series.items():
         bbl = "Big Bash" in s["name"]
@@ -97,7 +102,7 @@ def manual(events):
             else:
                 local = datetime.fromisoformat(row["start"]).replace(tzinfo=ZoneInfo(row["tz"]))
                 start = (local + timedelta(d)).astimezone(UTC); day = start.astimezone(SYD).date()
-            hit = None if all_day else next((e for e in events if e["sport"] == row["sport"]
+            hit = next((e for e in events if e["sport"] == row["sport"]
                   and iso(e["start"]).astimezone(SYD).date() == day and row["match"] in e["title"]), None)
             if not hit:
                 hit = dict(uid=f"m-{row['sport']}-{row['match']}-{first}-{d}".replace(" ", ""),
